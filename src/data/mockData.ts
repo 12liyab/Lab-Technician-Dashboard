@@ -3,7 +3,7 @@ import { Request, Sample, PendingRequest, PendingLabResult, InventoryItem } from
 export const mockRequests: Request[] = [
   {
     id: '1',
-    patientName: 'James Doe',
+    patientName: 'James ',
     patientId: 'PT-2024-256',
     requestId: 'REQ001',
     requestedBy: 'Dr. Emily Carter',
