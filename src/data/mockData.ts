@@ -1,6 +1,6 @@
 import { Request, Sample, PendingRequest, PendingLabResult, InventoryItem } from '@/types/lab';
 
-export const mockRequests: Request[] = [
+ex const mockRequests: Request[] = [
   {
     id: '1',
     patientName: 'John Doe',
